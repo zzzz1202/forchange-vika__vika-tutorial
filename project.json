@@ -1,6 +1,6 @@
 {
-  "name": "vika-training",
-  "description": "Vika 维格表培训",
+  "name": "vika-tutorial",
+  "description": "Vika 维格表入门教程",
   "version": "v0.0.1",
   "system": {
     "name": "Surfer",
