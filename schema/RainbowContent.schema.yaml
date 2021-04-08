@@ -1,0 +1,36 @@
+$define:
+  Color:
+    Color: string
+
+  (call):
+    (call): string
+
+  (jump):
+    (jump): string
+
+  (label):
+    (label): string
+
+  (set):
+    (set): string
+
+  (get):
+    (get): string
+
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+
+  Content:
+    $union:
+      - $ref: Color
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (set)
+      - $ref: (get)
+      - $ref: (match)
